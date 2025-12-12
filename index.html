@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <i class="fas fa-plus-circle text-white"></i> Medicon
+        </a>
+
+        <input type="checkbox" id="nav-toggle" />
+        <label for="nav-toggle" class="navbar-toggler">
+          <i class="fas fa-bars"></i>
+        </label>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Contact</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-3">
+            <a href="#" class="text-white"><i class="fas fa-search"></i></a>
+            <a href="#" class="text-white position-relative">
+              <i class="fas fa-shopping-cart"></i>
+              <span
+                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark"
+                style="font-size: 0.6rem"
+                >2</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section d-flex align-items-center">
+      <div class="container hero-content">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-5 mb-lg-0 animate-fade-up">
+            <h1 class="hero-title">
+              Your Health,<br />
+              <span class="serif-italic text-gold">Our</span> Priority
+            </h1>
+            <p class="lead mb-4 opacity-75">
+              Dedicated to providing high-quality medications, health products,
+              and personalized care.
+            </p>
+            <div class="d-flex gap-3 align-items-center">
+              <a href="#" class="btn btn-light-custom"
+                >Shop Now <i class="fas fa-arrow-right ms-2"></i
+              ></a>
+              <a href="#" class="btn text-white border-0"
+                >Learn More <i class="fas fa-arrow-right ms-1"></i
+              ></a>
+            </div>
+
+            <div class="mt-5 d-flex align-items-center gap-3">
+              <div class="d-flex">
+                <img
+                  src="./assets/152"
+                  class="rounded-circle border border-2 border-white"
+                  width="40"
+                  height="40"
+                  alt="User"
+                />
+                <img
+                  src="./assets/151"
+                  class="rounded-circle border border-2 border-white ms-n2"
+                  width="40"
+                  height="40"
+                  alt="User"
+                  style="margin-left: -15px"
+                />
+              </div>
+              <div>
+                <div class="text-warning small">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                  ><i class="fas fa-star"></i>
+                </div>
+                <div class="small opacity-75">12.5k Reviews</div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-6 text-center animate-fade-up"
+            style="animation-delay: 0.2s"
+          >
+            <div class="hero-image-container">
+              <img
+                src="./assets/professional_medical_hero_composition.png"
+                class="img-fluid"
+                alt="Medical Products"
+                style="
+                  max-height: 550px;
+                  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.25));
+                  border-radius: 20px;
+                "
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="bg-dark text-white py-5 my-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <p class="mb-4 opacity-75 lead" style="max-width: 450px">
+              At Medicon, we're dedicated to providing high-quality medications,
+              health products, and personalized care.
+            </p>
+            <a href="#" class="btn btn-outline-light rounded-pill px-4"
+              >Learn More About Us <i class="fas fa-arrow-right ms-2"></i
+            ></a>
+          </div>
+          <div class="col-md-3 text-center border-start border-secondary">
+            <i class="fas fa-arrow-right display-4 mb-3 text-gold"></i>
+            <h5>See More</h5>
+          </div>
+          <div class="col-md-3">
+            <div
+              class="d-flex align-items-center gap-3 mb-3 p-2 rounded hover-bg-dark-light"
+            >
+              <div
+                class="bg-warning rounded-circle p-2 text-dark d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="fas fa-thermometer"></i>
+              </div>
+              <div>
+                <div class="small opacity-75">Digital Thermometer</div>
+                <div class="fw-bold text-gold">$50.00</div>
+              </div>
+            </div>
+            <div
+              class="d-flex align-items-center gap-3 p-2 rounded hover-bg-dark-light"
+            >
+              <div
+                class="bg-warning rounded-circle p-2 text-dark d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                <i class="fas fa-heartbeat"></i>
+              </div>
+              <div>
+                <div class="small opacity-75">Blood Pressure</div>
+                <div class="fw-bold text-gold">$80.00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container text-center py-5">
+        <h2 class="mb-5 display-5">
+          Explore Our Wide Range<br />of Health Essentials
+        </h2>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-3 col-6 category-item">
+            <div class="category-circle">
+              <img
+                src="./assets/prescription_clipboard_icon.png"
+                width="100"
+                alt="Prescription"
+              />
+              <div class="category-btn"><i class="fas fa-arrow-right"></i></div>
+            </div>
+            <h5 class="mt-3">Prescription<br />Medications</h5>
+          </div>
+          <div class="col-lg-3 col-6 category-item">
+            <div class="category-circle">
+              <img
+                src="./assets/vitamins_icon.png"
+                width="100"
+                alt="Vitamins"
+              />
+              <div class="category-btn"><i class="fas fa-arrow-right"></i></div>
+            </div>
+            <h5 class="mt-3">Vitamins &<br />Supplements</h5>
+          </div>
+          <div class="col-lg-3 col-6 category-item">
+            <div class="category-circle">
+              <img
+                src="./assets/medical_pills_icon.png"
+                width="100"
+                alt="Drugs"
+              />
+              <div class="category-btn"><i class="fas fa-arrow-right"></i></div>
+            </div>
+            <h5 class="mt-3">Over-the<br />Counter Drugs</h5>
+          </div>
+          <div class="col-lg-3 col-6 category-item">
+            <div class="category-circle">
+              <img
+                src="./assets/medical_devices_icon.png"
+                width="100"
+                alt="Devices"
+              />
+              <div class="category-btn"><i class="fas fa-arrow-right"></i></div>
+            </div>
+            <h5 class="mt-3">Medical Equipment<br />& Devices</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div
+              class="promo-card bg-pink-custom d-flex align-items-center justify-content-between"
+            >
+              <div>
+                <h3>Pain Relief<br />Essentials</h3>
+                <div class="mt-4">
+                  <span
+                    class="small d-block text-muted text-uppercase fw-bold mb-1"
+                    >Starting at</span
+                  >
+                  <span class="display-5 fw-bold text-danger">$10</span>
+                </div>
+              </div>
+              <img
+                src="./assets/pain_relief_product.png"
+                class="img-fluid"
+                style="
+                  max-height: 250px;
+                  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+                "
+                alt="Pain Relief"
+              />
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div
+              class="promo-card bg-green-custom d-flex align-items-center justify-content-between"
+            >
+              <div>
+                <h3>Blood Pressure<br />Monitors</h3>
+                <div class="mt-4">
+                  <span
+                    class="small d-block text-muted text-uppercase fw-bold mb-1"
+                    >This Week</span
+                  >
+                  <span class="display-5 fw-bold text-success">20% Off</span>
+                </div>
+              </div>
+              <img
+                src="./assets/blood_pressure_monitor_product.png"
+                class="img-fluid"
+                style="
+                  max-height: 250px;
+                  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+                "
+                alt="BP Monitor"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-5">
+          <h2 class="display-6">Trending Products<br />For You</h2>
+          <a href="#" class="btn btn-dark rounded-pill px-4 py-2"
+            >Explore All Products <i class="fas fa-arrow-right ms-2"></i
+          ></a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-6 text-center">
+            <div class="product-card">
+              <img
+                src="./assets/medicine_bottle_product.png"
+                class="product-img"
+                alt="Product"
+              />
+              <div class="product-btn"><i class="fas fa-shopping-bag"></i></div>
+            </div>
+            <h6 class="mt-3 fw-bold">Paracetamol Tablets</h6>
+            <div class="fw-bold text-primary-green">$5.00</div>
+          </div>
+          <div class="col-lg-3 col-6 text-center">
+            <div class="product-card">
+              <img
+                src="./assets/medical_devices_icon.png"
+                class="product-img"
+                alt="Product"
+              />
+              <div class="product-btn"><i class="fas fa-shopping-bag"></i></div>
+            </div>
+            <h6 class="mt-3 fw-bold">Digital Thermometer</h6>
+            <div class="fw-bold text-primary-green">$15.00</div>
+          </div>
+          <div class="col-lg-3 col-6 text-center">
+            <div class="product-card">
+              <img
+                src="./assets/blood_pressure_monitor_product.png"
+                class="product-img"
+                alt="Product"
+              />
+              <div class="product-btn"><i class="fas fa-shopping-bag"></i></div>
+            </div>
+            <h6 class="mt-3 fw-bold">Blood Pressure Monitor</h6>
+            <div class="fw-bold text-primary-green">$60.00</div>
+          </div>
+          <div class="col-lg-3 col-6 text-center">
+            <div class="product-card">
+              <img
+                src="./assets/vitamins_icon.png"
+                class="product-img"
+                alt="Product"
+              />
+              <div class="product-btn"><i class="fas fa-shopping-bag"></i></div>
+            </div>
+            <h6 class="mt-3 fw-bold">Vitamin C Supplements</h6>
+            <div class="fw-bold text-primary-green">$12.00</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="service-section">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h2 class="mb-4 display-5">Convenient &<br />Flexible Service</h2>
+            <div
+              class="d-flex align-items-start gap-3 mb-4 p-3 bg-white rounded-4 shadow-sm"
+            >
+              <div class="bg-light rounded-circle p-3">
+                <i class="fas fa-truck text-warning fa-lg"></i>
+              </div>
+              <div>
+                <h5 class="mb-1">Home Delivery</h5>
+                <small class="text-muted"
+                  >Same-day delivery available in select areas.</small
+                >
+              </div>
+            </div>
+            <div
+              class="d-flex align-items-start gap-3 p-3 bg-white rounded-4 shadow-sm"
+            >
+              <div class="bg-light rounded-circle p-3">
+                <i class="fas fa-store text-warning fa-lg"></i>
+              </div>
+              <div>
+                <h5 class="mb-1">In-Store Pickup</h5>
+                <small class="text-muted"
+                  >Order online, collect at your convenience.</small
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 text-center position-relative">
+            <img
+              src="./assets/professional_delivery_person.png"
+              class="img-fluid"
+              alt="Delivery"
+              style="
+                max-height: 500px;
+                margin-bottom: -5rem;
+                filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section">
+      <div class="container text-center">
+        <h2 class="text-white mb-5">What Our<br />Customers Say</h2>
+
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4">
+            <div class="testimonial-card">
+              <img src="./assets/152" class="testimonial-img" alt="User" />
+              <h5 class="mt-3">Cameron Williamson</h5>
+              <p
+                class="small text-muted mb-3 text-uppercase fw-bold"
+                style="font-size: 0.7rem; letter-spacing: 1px"
+              >
+                Software Engineer
+              </p>
+              <p class="small fst-italic text-muted">
+                "I love Medicon's service and super reliable staff. I know that
+                I can order today and get my meds delivered the same day!"
+              </p>
+              <div class="text-warning small mt-3">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-md-4 d-none d-md-block"
+            style="transform: scale(0.9); opacity: 0.7"
+          >
+            <div class="testimonial-card">
+              <img src="./assets/151" class="testimonial-img" alt="User" />
+              <h5 class="mt-3">Jenny Wilson</h5>
+              <p
+                class="small text-muted mb-3 text-uppercase fw-bold"
+                style="font-size: 0.7rem; letter-spacing: 1px"
+              >
+                Marketing Coordinator
+              </p>
+              <p class="small fst-italic text-muted">
+                "Great selection of products and friendly customer service.
+                Highly recommended!"
+              </p>
+              <div class="text-warning small mt-3">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-5">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <h2 class="text-dark">Got Questions? We've<br />Got Answers.</h2>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <details>
+              <summary>Can I order prescription medications online?</summary>
+              <p>
+                Yes, you can easily upload your prescription and order
+                medications online. Our pharmacists will verify and process your
+                order.
+              </p>
+            </details>
+
+            <details open>
+              <summary class="text-primary-green">
+                What types of products do you offer?
+              </summary>
+              <p>
+                We offer prescription medications, over-the-counter drugs,
+                vitamins, supplements, personal care items, medical devices, and
+                first aid essentials.
+              </p>
+            </details>
+
+            <details>
+              <summary>How fast is delivery?</summary>
+              <p>
+                We offer same-day delivery for local orders placed before 2 PM.
+                Standard shipping takes 2-3 business days.
+              </p>
+            </details>
+
+            <details>
+              <summary>
+                Is it safe to buy medicine online from your store?
+              </summary>
+              <p>
+                Absolutely. We are a licensed pharmacy and follow strict safety
+                protocols. All medications are sourced from verified
+                manufacturers.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <a class="navbar-brand mb-4" href="#">
+              <i class="fas fa-plus-circle text-white"></i> Medicon
+            </a>
+            <p class="opacity-75 small" style="max-width: 300px">
+              We're dedicated to providing high-quality medications, health
+              products, and personalized care. Our experienced pharmacists are
+              here to guide you.
+            </p>
+          </div>
+          <div class="col-lg-2 col-6">
+            <h6
+              class="mb-4 text-gold text-uppercase small fw-bold"
+              style="letter-spacing: 1px"
+            >
+              Quick Link
+            </h6>
+            <a href="#" class="small">Home</a>
+            <a href="#" class="small">About</a>
+            <a href="#" class="small">Shop</a>
+            <a href="#" class="small">Blog</a>
+          </div>
+          <div class="col-lg-2 col-6">
+            <h6
+              class="mb-4 text-gold text-uppercase small fw-bold"
+              style="letter-spacing: 1px"
+            >
+              Categories
+            </h6>
+            <a href="#" class="small">Prescription Medications</a>
+            <a href="#" class="small">Equipment & Devices</a>
+            <a href="#" class="small">Wellness Products</a>
+            <a href="#" class="small">Vitamins & Supplements</a>
+          </div>
+          <div class="col-lg-4">
+            <h6
+              class="mb-4 text-gold text-uppercase small fw-bold"
+              style="letter-spacing: 1px"
+            >
+              Download Our Healthcare App
+            </h6>
+            <div class="d-flex gap-2">
+              <button
+                class="btn btn-outline-light btn-sm d-flex align-items-center gap-3 px-3 py-2 rounded-3 border-opacity-25"
+              >
+                <i class="fab fa-apple fa-2x"></i>
+                <div class="text-start lh-1">
+                  <small style="font-size: 0.6rem; opacity: 0.7"
+                    >Download on the</small
+                  ><br />
+                  <span class="fw-bold">App Store</span>
+                </div>
+              </button>
+              <button
+                class="btn btn-outline-light btn-sm d-flex align-items-center gap-3 px-3 py-2 rounded-3 border-opacity-25"
+              >
+                <i class="fab fa-google-play fa-2x"></i>
+                <div class="text-start lh-1">
+                  <small style="font-size: 0.6rem; opacity: 0.7"
+                    >GET IT ON</small
+                  ><br />
+                  <span class="fw-bold">Google Play</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-top border-white border-opacity-10 mt-5 pt-4 text-center small opacity-50"
+        >
+          &copy; 2024 Medicon. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
